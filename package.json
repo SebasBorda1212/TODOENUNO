@@ -9,7 +9,7 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "serve:ssr:paginaunica": "node dist/paginaunica/server/server.mjs",
-    "deploy": "ng build --configuration production --base-href=/PAGINA/ && npx angular-cli-ghpages --dir=dist/paginaunica"
+    "deploy": "ng build --configuration production --base-href=/PAGINA/ && npx angular-cli-ghpages --dir=dist/PAGINA"
   },
   "private": true,
   "packageManager": "npm@11.11.0",
